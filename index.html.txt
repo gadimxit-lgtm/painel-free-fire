@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Premium Free Fire</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #0a0a0a;
+      color: #fff;
+    }
+    header {
+      background: url('https://via.placeholder.com/1500x500?text=Free+Fire') center/cover no-repeat;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #ffcc00;
+      text-shadow: 2px 2px #000;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #fff;
+      text-shadow: 1px 1px #000;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .benefits, .proof {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .card {
+      background-color: #1a1a1a;
+      border: 2px solid #ff0000;
+      border-radius: 15px;
+      padding: 20px;
+      width: 250px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #ffcc00;
+    }
+    .card h3 {
+      color: #ffcc00;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    .cta {
+      margin: 40px 0;
+    }
+    .cta button {
+      background-color: #ff0000;
+      color: #fff;
+      font-size: 1.5em;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cta button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px #ffcc00;
+    }
+    footer {
+      background-color: #111;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+    @media(max-width: 768px){
+      .benefits, .proof {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🚀 O SEGREDO QUE OS TOPS NÃO QUEREM QUE VOCÊ SAIBA – FULL HS + SKINS RARAS! 🚀</h1>
+  <p>Domine o Free Fire e ganhe todas as partidas com o Painel Premium – acesso imediato para os primeiros que clicarem! ⚡</p>
+</header>
+
+<section>
+  <h2>🔥 O que você vai receber? 🔥</h2>
+  <div class="benefits">
+    <div class="card">
+      <img src="https://via.placeholder.com/250x150?text=Mira+Full+HS" alt="Mira Full HS">
+      <h3>🎯 Mira Full HS</h3>
+      <p>Acertos certeiros em todos os headshots sem esforço!</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/250x150?text=Skins+Exclusivas" alt="Skins Exclusivas">
+      <h3>💎 Skins Exclusivas</h3>
+      <p>Itens e skins secretas que ninguém mais tem no Free Fire!</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/250x150?text=Atualiza%C3%A7%C3%B5es+VIP" alt="Atualizações VIP">
+      <h3>⚡ Atualizações VIP</h3>
+      <p>Novas funções liberadas sempre para você estar à frente!</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/250x150?text=F%C3%A1cil+de+Usar" alt="Fácil de Usar">
+      <h3>🎮 Fácil de Usar</h3>
+      <p>Conecta, ativa e já começa a vencer todas as partidas!</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>💥 Depoimentos de quem já usa 💥</h2>
+  <div class="proof">
+    <div class="card">
+      <h3>😱 Jogador VIP</h3>
+      <p>"Não acreditei até testar… Full HS, skins incríveis… meus amigos ficaram chocados!"</p>
+    </div>
+    <div class="card">
+      <h3>💥 Gamer Secreto</h3>
+      <p>"Minha mira nunca foi tão perfeita… estou ganhando TODAS as partidas!"</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>💣 ACESSO GRATUITO LIMITADO – SOMENTE PARA OS PRIMEIROS 50! 💣</h2>
+  <button>🎯 QUERO MEU PAINEL AGORA MESMO! 🎯</button>
+</section>
+
+<section>
+  <h2>⏰ Últimas vagas!</h2>
+  <p>Promoção válida somente HOJE! Depois, o Painel Premium desaparece para sempre.</p>
+  <p>✅ Garantia 100% real: se não melhorar seu jogo, devolvemos seu dinheiro.</p>
+  <p>✅ Pagamento seguro via PIX, cartão ou boleto.</p>
+</section>
+
+<footer>
+  &copy; 2025 Painel Premium Free Fire. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
